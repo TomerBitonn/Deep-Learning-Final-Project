@@ -1,6 +1,7 @@
 # Boxing Jab Technique Classification 🥊
 
 **Author:** Tomer Biton
+
 **Course:** Deep Learning Final Project
 
 ## Project Overview
